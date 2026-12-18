@@ -1,24 +1,38 @@
 import Link from "next/link";
+import { Suspense } from "react";
 
+interface User {
+  id: number;
+  name: string;
+  age: number;
+}
+
+const getUsers = async () => {
+  const res = await fetch("http://localhost:3000/api/users");
+
+  if (!res) {
+    return new Error("Unable to fetch the users !");
+  }
+
+  return res.json();
+};
 const Users = () => {
+  const usersPromise = getUsers();
+
   return (
     <div>
       <h1>Users</h1>
-
-      <ul>
-        <li>
-          <Link href="/dashboard/users/1">User 1 </Link>
-        </li>
-        <li>
-          <Link href="/dashboard/users/2">User 2 </Link>
-        </li>
-        <li>
-          <Link href="/dashboard/users/3">User 3 </Link>
-        </li>
-        <li>
-          <Link href="/dashboard/users/4">User 4 </Link>
-        </li>
-      </ul>
+      <Suspense fallback={<p>Loading users...</p>}>
+        {usersPromise.then((users: User[]) => (
+          <ul>
+            {users.map((user) => (
+              <li key={user.id}>
+                <Link href="/dashboard/users/1">{user.name}</Link>
+              </li>
+            ))}
+          </ul>
+        ))}
+      </Suspense>
     </div>
   );
 };
