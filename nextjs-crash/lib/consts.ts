@@ -1,0 +1,42 @@
+export const events = [
+  {
+    image: "/images/event1.png",
+    title: "Tech Conference 2026",
+    slug: "tech-conference-2026",
+    location: "Bangalore",
+    date: "20 Dec 2026",
+    time: "10:00 AM",
+  },
+  {
+    image: "/images/event2.png",
+    title: "React Developer Meetup",
+    slug: "react-developer-meetup",
+    location: "Hyderabad",
+    date: "22 Dec 2026",
+    time: "11:00 AM",
+  },
+  {
+    image: "/images/event3.png",
+    title: "Startup Networking Event",
+    slug: "startup-networking",
+    location: "Mumbai",
+    date: "24 Dec 2026",
+    time: "02:00 PM",
+  },
+  {
+    image: "/images/event4.png",
+    title: "Web Development Workshop",
+    slug: "web-development-workshop",
+    location: "Pune",
+    date: "26 Dec 2026",
+    time: "09:30 AM",
+  },
+  {
+    image: "/images/event5.png",
+    title: "JavaScript Community Summit",
+    slug: "javascript-community-summit",
+    location: "Chennai",
+    date: "28 Dec 2026",
+    time: "04:00 PM",
+  },
+];
