@@ -41,13 +41,13 @@ const BannerSection = () => {
               htmlFor="password"
               className="block mb-2.5 text-sm font-medium text-heading"
             >
-              Your password
+              Description
             </label>
             <input
-              type="password"
-              id="password"
+              type="text"
+              id="desc"
               className="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-4 focus:ring-brand-medium block w-full px-3 py-2.5 shadow-xs placeholder:text-body"
-              placeholder="••••••••"
+              placeholder="Enter Your Query"
             />
           </div>
           <label htmlFor="remember" className="flex items-center mb-5">
