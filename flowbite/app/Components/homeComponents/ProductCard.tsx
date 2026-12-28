@@ -7,10 +7,10 @@ const ProductCard = ({ data }: { data: any }) => {
     <>
       {data ? (
         <figure className="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
-          <Image
-            className="h-[200px] w-[500px] object-cover"
+          <img
+            className="h-[300px] w-[500px] object-cover"
             src={thumbnail}
-            alt="Modern apartment building surrounded by greenery"
+            alt={title}
           />
           <h3 className="mt-4 text-2xl text-black">
             {title} {price}
