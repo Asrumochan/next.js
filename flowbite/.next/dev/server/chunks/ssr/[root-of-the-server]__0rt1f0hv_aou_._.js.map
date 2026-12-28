@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/sital/ASRU/Nextjs/flowbite/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}},
-    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///Users/sital/ASRU/Nextjs/flowbite/app/product/page.tsx"],"sourcesContent":["import React from \"react\";\n\nconst Product = () => {\n  return <h1 className=\"text-3xl text-center py-10\">Product</h1>;\n};\n\nexport default Product;\n"],"names":["Product","className"],"mappings":";;;;;;AAEA,MAAMA,UAAU;IACd,qBAAO,8OAAC;QAAGC,WAAU;kBAA6B;;;;;;AACpD;uCAEeD"}}]
-}

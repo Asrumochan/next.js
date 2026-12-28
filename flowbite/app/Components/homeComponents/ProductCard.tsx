@@ -3,8 +3,9 @@ import React from "react";
 const ProductCard = () => {
   return (
     <figure className="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
-      <img className="h-[500px]"
-        src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb58QY9Msx2xrOvVOdTD2-hSSQ5oNIUtavzRCFdJ5Rg_P6vPxriFqUfcVoJy_LYL_ROPnlajUs83WnrfcQFqkWaHhO9qqoTo_3vv_SblMcN_6-q0w4jAYGY-cOkoDpDaCNYmaWaT=s1360-w1360-h1020-rw"
+      <img
+        className="h-[500px]"
+        src="https://www.architecturaldigest.com/story/buzzworthy-new-buildings-architecture-article"
         alt=""
       />
       <h3 className="text-black text-2xl">Product1</h3>
