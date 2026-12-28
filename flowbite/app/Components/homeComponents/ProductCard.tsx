@@ -1,12 +1,14 @@
 import React from "react";
+import Image from "next/image";
+import propertyImage from "../../../assets/asd.webp";
 
 const ProductCard = () => {
   return (
     <figure className="bg-white rounded-lg shadow-md p-4 flex flex-col items-center">
-      <img
-        className="h-[500px] w-[500px]"
-        src="https://www.architecturaldigest.com/story/buzzworthy-new-buildings-architecture-article"
-        alt=""
+      <Image
+        className="h-[500px] w-[500px] object-cover"
+        src={propertyImage}
+        alt="Modern apartment building surrounded by greenery"
       />
       <h3 className="text-black text-2xl">Product1</h3>
       <p className="text-black">
