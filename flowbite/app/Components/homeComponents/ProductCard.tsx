@@ -1,5 +1,5 @@
-import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import propertyImage from "../../../assets/asd.webp";
 
 const ProductCard = () => {
@@ -10,15 +10,16 @@ const ProductCard = () => {
         src={propertyImage}
         alt="Modern apartment building surrounded by greenery"
       />
-      <h3 className="text-black text-2xl">Product1</h3>
-      <p className="text-black">
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet a at
-        sequi deleniti voluptas assumenda temporibus veritatis sed doloremque
-        fugit.
+      <h3 className="mt-4 text-2xl text-black">Brookefield Garden Residence</h3>
+      <p className="mt-2 text-center text-black">
+        A bright apartment in a gated community in Brookefield, Bengaluru.
       </p>
-      <button className="bg-amber-500 text-black px-4 py-2 rounded">
-        Read More
-      </button>
+      <Link
+        href="/product"
+        className="mt-5 rounded-lg bg-amber-500 px-4 py-2 font-medium text-black transition hover:bg-amber-400"
+      >
+        View details
+      </Link>
     </figure>
   );
 };
