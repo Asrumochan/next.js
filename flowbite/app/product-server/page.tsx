@@ -1,22 +1,34 @@
-import React from "react";
+import { Suspense } from "react";
 import { getProducts } from "../services/productApi";
 import ProductCard from "../Components/homeComponents/ProductCard";
 
-const ProductServer = async () => {
+async function ProductList() {
   const data = await getProducts();
-  console.log(data);
+
+  return (
+    <div className="grid grid-cols-4 gap-4">
+      {data.map((product: any) => (
+        <ProductCard key={product.id} data={product} />
+      ))}
+    </div>
+  );
+}
+
+export default function ProductServer() {
   return (
     <div>
       <h1 className="text-3xl text-center py-10">Product</h1>
       <div className="max-w-[1320px] mx-auto mt-10">
-        <div className="grid grid-cols-4 gap-4">
-          {data.map((product: any, index: number) => (
-            <ProductCard key={index} data={product} />
-          ))}
-        </div>
+        <Suspense
+          fallback={
+            <p className="col-span-4 text-center" role="status">
+              Loading products...
+            </p>
+          }
+        >
+          <ProductList />
+        </Suspense>
       </div>
     </div>
   );
-};
-
-export default ProductServer;
+}

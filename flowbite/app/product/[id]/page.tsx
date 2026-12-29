@@ -2,22 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import propertyImage from "../../../assets/asd.webp";
-
-const product = {
-  id: "1",
-  name: "Brookefield Garden Residence",
-  location: "Brookefield, Bengaluru",
-  price: "Price on request",
-  description:
-    "A bright apartment in a gated community, with a private balcony and shared spaces for relaxing, working out, and spending time with family.",
-  details: [
-    ["Home type", "Apartment"],
-    ["Bedrooms", "3 bedrooms"],
-    ["Bathrooms", "2 bathrooms"],
-    ["Outdoor space", "Private balcony"],
-  ],
-  amenities: ["Swimming pool", "Fitness center", "Library", "Kids’ play area"],
-};
+import { getProductDetails, getProducts } from "@/app/services/productApi";
 
 export default async function ProductDetailsPage({
   params,
@@ -25,10 +10,7 @@ export default async function ProductDetailsPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-
-  if (id !== product.id) {
-    notFound();
-  }
+  const product = await getProductDetails(id);
 
   return (
     <main className="min-h-screen bg-stone-50 px-5 py-10 sm:py-14">
